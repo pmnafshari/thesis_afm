@@ -1,0 +1,161 @@
+# Dataset configuration
+# This file defines sample metadata, labels, spring constant corrections,
+# and which samples have digital histology available.
+
+# -------------------------------------------------------
+# Paths (relative to project root)
+# -------------------------------------------------------
+paths:
+  raw_afm: "data/raw/afm"
+  raw_histology: "data/raw/histology"
+  processed_afm: "data/processed/afm_curves"
+  processed_patches: "data/processed/patches"
+  splits: "data/processed/splits"
+
+# -------------------------------------------------------
+# Samples that have both AFM and SVS histology files
+# These are the only samples used for multimodal training
+# -------------------------------------------------------
+multimodal_samples:
+  - "1347"
+  - "2543"
+  - "3464"
+
+# -------------------------------------------------------
+# SVS file mapping: sample_id -> filename
+# -------------------------------------------------------
+svs_files:
+  "1347": "1347.svs"
+  "2543": "2543.svs"
+  "3464": "3464.svs"
+
+# -------------------------------------------------------
+# Spring constant corrections (from Info file, update 28-05-24)
+# Only samples with incorrect tip box labels need correction.
+# 753B, 754A, 3107A have the correct spring constant but
+# the setpoint is still trimmed to 300 nN by the global rule.
+# -------------------------------------------------------
+spring_constant_corrections:
+  "3374A":
+    spring_constant_Nm: 1.586
+    setpoint_nN: 283.21   # original setpoint was wrong, use this value
+  "3374B":
+    spring_constant_Nm: 1.586
+    setpoint_nN: 283.21
+  "753A":
+    spring_constant_Nm: 1.835
+    setpoint_nN: 327.68   # from Info file table
+  "753B":
+    spring_constant_Nm: 1.835
+    setpoint_nN: 500.0    # original setpoint was correct for 753B
+
+# -------------------------------------------------------
+# Global setpoint trim: all samples are trimmed to 300 nN
+# -------------------------------------------------------
+global_setpoint_trim_nN: 300.0
+
+# -------------------------------------------------------
+# Task 1: Meningioma subtype (binary classification)
+# 0 = Meningothelial
+# 1 = Psammomatous
+# Source: Info file (Info file.docx)
+# UNKNOWN = label is missing from Info file, ask supervisor
+# -------------------------------------------------------
+task1_labels:
+  # 0 = Meningothelial, 1 = Psammomatous, 2 = Mixed, 3 = Clear cells
+  "224":    0   # MENINGOTHELIAL G2
+  "2926":   0   # MENINGOTHELIAL G2
+  "1125":   1   # PSAMMOMATOUS G1
+  "753A":   0   # MENINGOTHELIAL G1
+  "753B":   0   # MENINGOTHELIAL G1
+  "3374A":  0   # MENINGOTHELIAL G1
+  "3374B":  0   # MENINGOTHELIAL G1
+  "3107A":  0   # MENINGOTHELIAL G1
+  "754A":   0   # MENINGOTHELIAL G1
+  "3464":   0   # MENINGOTHELIAL G2
+  "801A":   0   # MENINGOTHELIAL G1
+  "801B":   0   # MENINGOTHELIAL G1
+  "1525A":  0   # MENINGOTHELIAL G1
+  "1525B":  0   # MENINGOTHELIAL G1
+  "3174A":  0   # MENINGOTHELIAL G1
+  "3174B":  0   # MENINGOTHELIAL G1
+  "125":    0   # MENINGOTHELIAL G2
+  "1229":   0   # MENINGOTHELIAL G2
+  "3465":   0   # MENINGOTHELIAL G2
+  "1347":   2   # MIXED (fibrous-meningothelial) G1
+  "2543":   2   # MIXED (fibrous-meningothelial) G1
+  "231A":   3   # CLEAR CELLS G2
+  "231B":   3   # CLEAR CELLS G2
+
+# -------------------------------------------------------
+# Task 2: Outcome prediction (grade)
+# 0 = Grade 1 (benign)
+# 1 = Grade 2 (atypical)
+# Source: Info file (Info file.docx)
+# UNKNOWN = label is missing from Info file, ask supervisor
+# -------------------------------------------------------
+# -------------------------------------------------------
+# Meningothelial-only samples for grade prediction
+# Only meningothelial type is used for training.
+# -------------------------------------------------------
+meningothelial_only_samples:
+  - "224"
+  - "2926"
+  - "753A"
+  - "753B"
+  - "3374A"
+  - "3374B"
+  - "3107A"
+  - "754A"
+  - "3464"
+  - "3464A"
+  - "3464B"
+  - "801A"
+  - "801B"
+  - "1525A"
+  - "1525B"
+  - "3174A"
+  - "3174B"
+  - "125A"
+  - "125B"
+  - "1229A"
+  - "1229B"
+  - "3465A"
+  - "3465B"
+
+task2_labels:
+  # 0 = Grade 1 (benign), 1 = Grade 2 (atypical)
+  # Only meningothelial samples included
+  "224":    1   # MENINGOTHELIAL G2
+  "2926":   1   # MENINGOTHELIAL G2
+  "753A":   0   # MENINGOTHELIAL G1
+  "753B":   0   # MENINGOTHELIAL G1
+  "3374A":  0   # MENINGOTHELIAL G1
+  "3374B":  0   # MENINGOTHELIAL G1
+  "3107A":  0   # MENINGOTHELIAL G1
+  "754A":   0   # MENINGOTHELIAL G1
+  "3464":   1   # MENINGOTHELIAL G2
+  "3464A":  1   # MENINGOTHELIAL G2
+  "3464B":  1   # MENINGOTHELIAL G2
+  "801A":   0   # MENINGOTHELIAL G1
+  "801B":   0   # MENINGOTHELIAL G1
+  "1525A":  0   # MENINGOTHELIAL G1
+  "1525B":  0   # MENINGOTHELIAL G1
+  "3174A":  0   # MENINGOTHELIAL G1
+  "3174B":  0   # MENINGOTHELIAL G1
+  "125A":   1   # MENINGOTHELIAL G2
+  "125B":   1   # MENINGOTHELIAL G2
+  "1229A":  1   # MENINGOTHELIAL G2
+  "1229B":  1   # MENINGOTHELIAL G2
+  "3465A":  1   # MENINGOTHELIAL G2
+  "3465B":  1   # MENINGOTHELIAL G2
+
+# -------------------------------------------------------
+# Patch extraction settings for histology images
+# -------------------------------------------------------
+patch_extraction:
+  patch_size: 224       # pixels, square patches
+  magnification: 20     # target magnification level
+  overlap: 0.0          # fraction of overlap between patches (0 = no overlap)
+  max_patches_per_slide: 500
+  tissue_threshold: 0.7  # minimum fraction of tissue in a patch to keep it

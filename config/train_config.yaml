@@ -1,0 +1,86 @@
+# Training configuration
+# This file defines hyperparameters, model selection,
+# and experiment settings for all tasks.
+
+# -------------------------------------------------------
+# General training settings
+# -------------------------------------------------------
+training:
+  seed: 42
+  num_epochs: 20
+  early_stopping_patience: 5
+  batch_size: 128
+  num_workers: 0         # set to 0 on macOS to avoid shared memory errors
+  val_split: 0.15
+  test_split: 0.15
+  device: "mps"         # Apple Silicon GPU (MPS). Change to "cuda" or "cpu" if needed
+
+# -------------------------------------------------------
+# Optimizer settings
+# -------------------------------------------------------
+optimizer:
+  name: "adam"          # options: adam, adamw, sgd
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+
+# -------------------------------------------------------
+# Learning rate scheduler
+# -------------------------------------------------------
+scheduler:
+  name: "cosine"        # options: cosine, step, plateau
+  warmup_epochs: 5
+
+# -------------------------------------------------------
+# Loss function
+# -------------------------------------------------------
+loss:
+  name: "focal"         # options: cross_entropy, focal, weighted_cross_entropy
+  focal_gamma: 2.0
+
+# -------------------------------------------------------
+# Image encoder models to evaluate
+# These are the backbones used for the histology branch
+# -------------------------------------------------------
+image_encoders:
+  - "resnet18"
+  - "resnet34"
+  - "resnet50"
+  - "resnet101"
+  - "resnet152"
+  - "vgg16"
+  - "vgg19"
+  - "efficientnet_b0"
+  - "efficientnet_b3"
+  - "inception_v3"
+  - "densenet121"
+  - "mobilenet_v3_large"
+  - "vit_b_16"
+
+# -------------------------------------------------------
+# AFM encoder type
+# -------------------------------------------------------
+afm_encoder: "temporal_cnn"   # options: temporal_cnn, transformer
+
+# -------------------------------------------------------
+# Fusion strategy for multimodal models
+# -------------------------------------------------------
+fusion_strategy: "attention"   # options: late, early, attention
+
+# -------------------------------------------------------
+# Custom hybrid model settings (AFMHistoNet)
+# -------------------------------------------------------
+hybrid_model:
+  afm_channels: [32, 64, 128]
+  image_encoder: "resnet50"
+  cross_attention_heads: 4
+  cross_attention_dim: 256
+  classifier_hidden: 256
+  dropout: 0.4
+
+# -------------------------------------------------------
+# Output and logging
+# -------------------------------------------------------
+output:
+  results_dir: "results"
+  save_best_model: true
+  log_interval: 10     # print training status every N batches

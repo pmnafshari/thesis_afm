@@ -1,0 +1,96 @@
+# -------------------------------------------------------
+# Data files (large, raw, or generated)
+# -------------------------------------------------------
+data/raw/
+data/processed/
+materials/
+
+# -------------------------------------------------------
+# Model checkpoints and large binary outputs
+# -------------------------------------------------------
+results/task1/checkpoints/
+results/task2/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.svs
+
+# -------------------------------------------------------
+# Python cache and compiled files
+# -------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -------------------------------------------------------
+# Virtual environments
+# -------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------------------------------------
+# Jupyter notebooks checkpoints (keep .ipynb files)
+# -------------------------------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------------------------------
+# System files
+# -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------------------------------
+# IDE and editor files
+# -------------------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------------------------------------------
+# Logs and temporary files
+# -------------------------------------------------------
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+
+# -------------------------------------------------------
+# Environment variables
+# -------------------------------------------------------
+.env
+.env.local
+
+# -------------------------------------------------------
+# Wandb and MLflow artifacts
+# -------------------------------------------------------
+wandb/
+mlruns/
+
+# -------------------------------------------------------
+# Large result files (keep plots and reports)
+# -------------------------------------------------------
+results/kfold/*/AFMClassifier_*/checkpoints/
+results/kfold/*/AFMClassifier_*/*.pth
+results/task1/checkpoints/
+results/task2/checkpoints/
+*.npy
+
+# -------------------------------------------------------
+# Temporary and converted files
+# -------------------------------------------------------
+info_temp.txt
+*.docx
