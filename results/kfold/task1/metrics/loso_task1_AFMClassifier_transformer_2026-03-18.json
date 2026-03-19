@@ -1,0 +1,187 @@
+{
+  "per_fold": [
+    {
+      "accuracy": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_macro": 0.0,
+      "recall_macro": 0.0,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          5625,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       0.00      0.00      0.00       0.0\n  Psammomatous       0.00      0.00      0.00    5625.0\n\n      accuracy                           0.00    5625.0\n     macro avg       0.00      0.00      0.00    5625.0\n  weighted avg       0.00      0.00      0.00    5625.0\n",
+      "test_sample": "1125",
+      "fold": 0
+    },
+    {
+      "accuracy": 0.22725925925925927,
+      "f1_macro": 0.18517624336069533,
+      "f1_weighted": 0.37035248672139065,
+      "precision_macro": 0.5,
+      "recall_macro": 0.11362962962962964,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          2301,
+          7824
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      0.23      0.37     10125\n  Psammomatous       0.00      0.00      0.00         0\n\n      accuracy                           0.23     10125\n     macro avg       0.50      0.11      0.19     10125\n  weighted avg       1.00      0.23      0.37     10125\n",
+      "test_sample": "224",
+      "fold": 1
+    },
+    {
+      "accuracy": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_macro": 0.0,
+      "recall_macro": 0.0,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          900
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       0.00      0.00      0.00     900.0\n  Psammomatous       0.00      0.00      0.00       0.0\n\n      accuracy                           0.00     900.0\n     macro avg       0.00      0.00      0.00     900.0\n  weighted avg       0.00      0.00      0.00     900.0\n",
+      "test_sample": "2926",
+      "fold": 2
+    },
+    {
+      "accuracy": 0.24565656565656566,
+      "f1_macro": 0.19721050924424263,
+      "f1_weighted": 0.39442101848848526,
+      "precision_macro": 0.5,
+      "recall_macro": 0.12282828282828283,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          608,
+          1867
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      0.25      0.39      2475\n  Psammomatous       0.00      0.00      0.00         0\n\n      accuracy                           0.25      2475\n     macro avg       0.50      0.12      0.20      2475\n  weighted avg       1.00      0.25      0.39      2475\n",
+      "test_sample": "3107A",
+      "fold": 3
+    },
+    {
+      "accuracy": 0.8479505381268605,
+      "f1_macro": 0.45885997521685257,
+      "f1_weighted": 0.9177199504337051,
+      "precision_macro": 0.5,
+      "recall_macro": 0.42397526906343025,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          7406,
+          1328
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      0.85      0.92      8734\n  Psammomatous       0.00      0.00      0.00         0\n\n      accuracy                           0.85      8734\n     macro avg       0.50      0.42      0.46      8734\n  weighted avg       1.00      0.85      0.92      8734\n",
+      "test_sample": "3374A",
+      "fold": 4
+    },
+    {
+      "accuracy": 0.7738095238095238,
+      "f1_macro": 0.436241610738255,
+      "f1_weighted": 0.8724832214765099,
+      "precision_macro": 0.5,
+      "recall_macro": 0.3869047619047619,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          65,
+          19
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      0.77      0.87        84\n  Psammomatous       0.00      0.00      0.00         0\n\n      accuracy                           0.77        84\n     macro avg       0.50      0.39      0.44        84\n  weighted avg       1.00      0.77      0.87        84\n",
+      "test_sample": "3374B",
+      "fold": 5
+    },
+    {
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "f1_weighted": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          7441
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      1.00      1.00      7441\n\n      accuracy                           1.00      7441\n     macro avg       1.00      1.00      1.00      7441\n  weighted avg       1.00      1.00      1.00      7441\n",
+      "test_sample": "753A",
+      "fold": 6
+    },
+    {
+      "accuracy": 0.18967587034813926,
+      "f1_macro": 0.15943491422805248,
+      "f1_weighted": 0.31886982845610495,
+      "precision_macro": 0.5,
+      "recall_macro": 0.09483793517406963,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          474,
+          2025
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      0.19      0.32      2499\n  Psammomatous       0.00      0.00      0.00         0\n\n      accuracy                           0.19      2499\n     macro avg       0.50      0.09      0.16      2499\n  weighted avg       1.00      0.19      0.32      2499\n",
+      "test_sample": "753B",
+      "fold": 7
+    },
+    {
+      "accuracy": 1.0,
+      "f1_macro": 1.0,
+      "f1_weighted": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          2025
+        ]
+      ],
+      "classification_report": "                precision    recall  f1-score   support\n\nMeningothelial       1.00      1.00      1.00      2025\n\n      accuracy                           1.00      2025\n     macro avg       1.00      1.00      1.00      2025\n  weighted avg       1.00      1.00      1.00      2025\n",
+      "test_sample": "754A",
+      "fold": 8
+    }
+  ],
+  "aggregate": {
+    "accuracy_mean": 0.476,
+    "accuracy_std": 0.3981
+  }
+}

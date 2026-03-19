@@ -1,0 +1,215 @@
+{
+  "per_fold": [
+    {
+      "accuracy": 0.0,
+      "f1_macro": 0.0,
+      "f1_weighted": 0.0,
+      "precision_macro": 0.0,
+      "recall_macro": 0.0,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          5625,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold00",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 5625
+    },
+    {
+      "accuracy": 0.4209382716049383,
+      "f1_macro": 0.2962396608048933,
+      "f1_weighted": 0.5924793216097866,
+      "precision_macro": 0.5,
+      "recall_macro": 0.21046913580246915,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          4262,
+          5863
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold01",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 10125
+    },
+    {
+      "accuracy": 0.9888888888888889,
+      "f1_macro": 0.4972067039106145,
+      "f1_weighted": 0.994413407821229,
+      "precision_macro": 0.5,
+      "recall_macro": 0.49444444444444446,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          890,
+          10
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold02",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 900
+    },
+    {
+      "accuracy": 0.5216161616161616,
+      "f1_macro": 0.3428040361125863,
+      "f1_weighted": 0.6856080722251726,
+      "precision_macro": 0.5,
+      "recall_macro": 0.2608080808080808,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          1291,
+          1184
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold03",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 2475
+    },
+    {
+      "accuracy": 0.9973666132356309,
+      "f1_macro": 0.4993407853253081,
+      "f1_weighted": 0.9986815706506162,
+      "precision_macro": 0.5,
+      "recall_macro": 0.49868330661781546,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          8711,
+          23
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold04",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 8734
+    },
+    {
+      "accuracy": 0.9047619047619048,
+      "f1_macro": 0.475,
+      "f1_weighted": 0.95,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4523809523809524,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          76,
+          8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold05",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 84
+    },
+    {
+      "accuracy": 0.9922053487434485,
+      "f1_macro": 0.49804371289800325,
+      "f1_weighted": 0.9960874257960065,
+      "precision_macro": 0.5,
+      "recall_macro": 0.49610267437172423,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          7383,
+          58
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold06",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 7441
+    },
+    {
+      "accuracy": 0.9395758303321329,
+      "f1_macro": 0.4844233546523623,
+      "f1_weighted": 0.9688467093047246,
+      "precision_macro": 0.5,
+      "recall_macro": 0.46978791516606644,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          2348,
+          151
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold07",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 2499
+    },
+    {
+      "accuracy": 0.980246913580247,
+      "f1_macro": 0.49501246882793015,
+      "f1_weighted": 0.9900249376558603,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4901234567901235,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          1985,
+          40
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold08",
+      "task": "task1",
+      "mode": "afm_only",
+      "date": "2026-03-18",
+      "num_test_samples": 2025
+    }
+  ],
+  "aggregate": {
+    "accuracy_mean": 0.7495,
+    "accuracy_std": 0.3355
+  }
+}
