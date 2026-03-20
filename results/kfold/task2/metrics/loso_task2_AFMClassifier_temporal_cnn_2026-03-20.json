@@ -1,0 +1,515 @@
+{
+  "per_fold": [
+    {
+      "accuracy": 0.8342222222222222,
+      "f1_macro": 0.4548097891931185,
+      "f1_weighted": 0.909619578386237,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4171111111111111,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          373,
+          1877
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold00",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 2250
+    },
+    {
+      "accuracy": 0.8669630642954856,
+      "f1_macro": 0.46437076387616777,
+      "f1_weighted": 0.9287415277523355,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4334815321477428,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          389,
+          2535
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold01",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 2924
+    },
+    {
+      "accuracy": 0.9540109746537758,
+      "f1_macro": 0.48823214763305695,
+      "f1_weighted": 0.9764642952661139,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4770054873268879,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          528,
+          10953
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold02",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 11481
+    },
+    {
+      "accuracy": 0.9733532670829302,
+      "f1_macro": 0.49324836222648066,
+      "f1_weighted": 0.9864967244529614,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4866766335414651,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          303,
+          11068
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold03",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 11371
+    },
+    {
+      "accuracy": 0.9975757575757576,
+      "f1_macro": 0.4993932038834951,
+      "f1_weighted": 0.9987864077669902,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4987878787878788,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          4938,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold04",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 4950
+    },
+    {
+      "accuracy": 0.47830744509908946,
+      "f1_macro": 0.32355072463768114,
+      "f1_weighted": 0.6471014492753623,
+      "precision_macro": 0.5,
+      "recall_macro": 0.23915372254954473,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          3572,
+          3896
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold05",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 7468
+    },
+    {
+      "accuracy": 0.8999506172839506,
+      "f1_macro": 0.4736705307480376,
+      "f1_weighted": 0.9473410614960752,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4499753086419753,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          1013,
+          9112
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold06",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 10125
+    },
+    {
+      "accuracy": 0.9833333333333333,
+      "f1_macro": 0.4957983193277311,
+      "f1_weighted": 0.9915966386554622,
+      "precision_macro": 0.5,
+      "recall_macro": 0.49166666666666664,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          885
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold07",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 900
+    },
+    {
+      "accuracy": 0.4303030303030303,
+      "f1_macro": 0.3008474576271186,
+      "f1_weighted": 0.6016949152542372,
+      "precision_macro": 0.5,
+      "recall_macro": 0.21515151515151515,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          1065,
+          1410
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold08",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 2475
+    },
+    {
+      "accuracy": 0.9692222222222222,
+      "f1_macro": 0.49218529594312477,
+      "f1_weighted": 0.9843705918862496,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4846111111111111,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          8723,
+          277
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold09",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 9000
+    },
+    {
+      "accuracy": 0.8742857142857143,
+      "f1_macro": 0.46646341463414637,
+      "f1_weighted": 0.9329268292682927,
+      "precision_macro": 0.5,
+      "recall_macro": 0.43714285714285717,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          1377,
+          198
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold10",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 1575
+    },
+    {
+      "accuracy": 0.9384016487291047,
+      "f1_macro": 0.484111045481394,
+      "f1_weighted": 0.9682220909627881,
+      "precision_macro": 0.5,
+      "recall_macro": 0.46920082436455235,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          8196,
+          538
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "model": "AFMClassifier_temporal_cnn_fold11",
+      "task": "task2",
+      "mode": "afm_only",
+      "date": "2026-03-20",
+      "num_test_samples": 8734
+    },
+    {
+      "accuracy": 0.19047619047619047,
+      "f1_macro": 0.16,
+      "f1_weighted": 0.32,
+      "precision_macro": 0.5,
+      "recall_macro": 0.09523809523809523,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          16,
+          68
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.19      0.32        84\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.19        84\n       macro avg       0.50      0.10      0.16        84\n    weighted avg       1.00      0.19      0.32        84\n",
+      "test_sample": "3374B",
+      "fold": 12
+    },
+    {
+      "accuracy": 0.9333333333333333,
+      "f1_macro": 0.4827586206896552,
+      "f1_weighted": 0.9655172413793104,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4666666666666667,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          210
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.93      0.97       225\n\n        accuracy                           0.93       225\n       macro avg       0.50      0.47      0.48       225\n    weighted avg       1.00      0.93      0.97       225\n",
+      "test_sample": "3464",
+      "fold": 13
+    },
+    {
+      "accuracy": 0.17651586419225176,
+      "f1_macro": 0.15003271062004797,
+      "f1_weighted": 0.30006542124009594,
+      "precision_macro": 0.5,
+      "recall_macro": 0.08825793209612588,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          9629,
+          2064
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.18      0.30     11693\n\n        accuracy                           0.18     11693\n       macro avg       0.50      0.09      0.15     11693\n    weighted avg       1.00      0.18      0.30     11693\n",
+      "test_sample": "3464A",
+      "fold": 14
+    },
+    {
+      "accuracy": 0.6082181751624417,
+      "f1_macro": 0.37819382006487223,
+      "f1_weighted": 0.7563876401297445,
+      "precision_macro": 0.5,
+      "recall_macro": 0.30410908758122085,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          4281,
+          6646
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.61      0.76     10927\n\n        accuracy                           0.61     10927\n       macro avg       0.50      0.30      0.38     10927\n    weighted avg       1.00      0.61      0.76     10927\n",
+      "test_sample": "3464B",
+      "fold": 15
+    },
+    {
+      "accuracy": 0.762588697956741,
+      "f1_macro": 0.43265266527622837,
+      "f1_weighted": 0.8653053305524567,
+      "precision_macro": 0.5,
+      "recall_macro": 0.3812943489783705,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          2777,
+          8920
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.76      0.87     11697\n\n        accuracy                           0.76     11697\n       macro avg       0.50      0.38      0.43     11697\n    weighted avg       1.00      0.76      0.87     11697\n",
+      "test_sample": "3465A",
+      "fold": 16
+    },
+    {
+      "accuracy": 0.8208747168496253,
+      "f1_macro": 0.4508133971291866,
+      "f1_weighted": 0.9016267942583732,
+      "precision_macro": 0.5,
+      "recall_macro": 0.41043735842481266,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          2056,
+          9422
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.82      0.90     11478\n\n        accuracy                           0.82     11478\n       macro avg       0.50      0.41      0.45     11478\n    weighted avg       1.00      0.82      0.90     11478\n",
+      "test_sample": "3465B",
+      "fold": 17
+    },
+    {
+      "accuracy": 0.6194059938180352,
+      "f1_macro": 0.3824896265560166,
+      "f1_weighted": 0.7649792531120332,
+      "precision_macro": 0.5,
+      "recall_macro": 0.3097029969090176,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          4609,
+          2832
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.62      0.76      7441\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.62      7441\n       macro avg       0.50      0.31      0.38      7441\n    weighted avg       1.00      0.62      0.76      7441\n",
+      "test_sample": "753A",
+      "fold": 18
+    },
+    {
+      "accuracy": 0.33093237294917965,
+      "f1_macro": 0.2486470234515935,
+      "f1_weighted": 0.497294046903187,
+      "precision_macro": 0.5,
+      "recall_macro": 0.16546618647458983,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          827,
+          1672
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.33      0.50      2499\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.33      2499\n       macro avg       0.50      0.17      0.25      2499\n    weighted avg       1.00      0.33      0.50      2499\n",
+      "test_sample": "753B",
+      "fold": 19
+    },
+    {
+      "accuracy": 0.8212345679012346,
+      "f1_macro": 0.4509219088937093,
+      "f1_weighted": 0.9018438177874186,
+      "precision_macro": 0.5,
+      "recall_macro": 0.4106172839506173,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          1663,
+          362
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.82      0.90      2025\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.82      2025\n       macro avg       0.50      0.41      0.45      2025\n    weighted avg       1.00      0.82      0.90      2025\n",
+      "test_sample": "754A",
+      "fold": 20
+    },
+    {
+      "accuracy": 0.8123076923076923,
+      "f1_macro": 0.44821731748726656,
+      "f1_weighted": 0.8964346349745331,
+      "precision_macro": 0.5,
+      "recall_macro": 0.40615384615384614,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          2376,
+          549
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.81      0.90      2925\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.81      2925\n       macro avg       0.50      0.41      0.45      2925\n    weighted avg       1.00      0.81      0.90      2925\n",
+      "test_sample": "801A",
+      "fold": 21
+    },
+    {
+      "accuracy": 0.8483950617283951,
+      "f1_macro": 0.4589901148811114,
+      "f1_weighted": 0.9179802297622228,
+      "precision_macro": 0.5,
+      "recall_macro": 0.42419753086419754,
+      "auc_roc": NaN,
+      "confusion_matrix": [
+        [
+          6872,
+          1228
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       1.00      0.85      0.92      8100\nGrade_2_Atypical       0.00      0.00      0.00         0\n\n        accuracy                           0.85      8100\n       macro avg       0.50      0.42      0.46      8100\n    weighted avg       1.00      0.85      0.92      8100\n",
+      "test_sample": "801B",
+      "fold": 22
+    }
+  ],
+  "aggregate": {
+    "accuracy_mean": 0.7445,
+    "accuracy_std": 0.25
+  }
+}

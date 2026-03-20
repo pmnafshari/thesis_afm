@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.9384016487291047,
+  "f1_macro": 0.484111045481394,
+  "f1_weighted": 0.9682220909627881,
+  "precision_macro": 0.5,
+  "recall_macro": 0.46920082436455235,
+  "auc_roc": NaN,
+  "confusion_matrix": [
+    [
+      8196,
+      538
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "model": "AFMClassifier_temporal_cnn_fold11",
+  "task": "task2",
+  "mode": "afm_only",
+  "date": "2026-03-20",
+  "num_test_samples": 8734
+}
