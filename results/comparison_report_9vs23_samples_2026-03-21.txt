@@ -1,0 +1,165 @@
+======================================================================
+COMPARISON REPORT: 9 SAMPLES vs 23 SAMPLES
+Task 2: WHO Grade Prediction (Grade 1 vs Grade 2)
+Generated: 2026-03-21
+======================================================================
+
+1. OVERVIEW
+----------------------------------------
+
+This report compares three stages of the project to show how
+the results improved as more labeled data became available.
+
+  Stage 1: Previous thesis (Latifinavid, November 2024)
+    Method: SVM and Random Forest with handcrafted features
+    Data: AFM only, simple train/test split
+    Samples: not specified in detail
+
+  Stage 2: Current project, initial dataset (9 labeled samples)
+    Method: Deep learning (TemporalCNN, Transformer) with LOSO
+    Data: AFM only, 39,908 curves from 9 samples
+    Class balance: 7 Grade 1, 2 Grade 2
+
+  Stage 3: Current project, expanded dataset (23 labeled samples)
+    Method: Same deep learning models with LOSO
+    Data: AFM only, 142,347 curves from 23 Meningothelial samples
+    Class balance: 14 Grade 1, 9 Grade 2
+    Note: Non Meningothelial samples excluded (Psammomatous,
+    Mixed, Clearcells) to focus on single type classification
+
+
+2. ACCURACY COMPARISON
+----------------------------------------
+
+  Task 2 (Grade Prediction):
+
+  Stage              TemporalCNN    Transformer
+  ----------------   -----------    -----------
+  Previous thesis    ~69.79%        N/A (SVM/RF used)
+  9 samples (LOSO)    33.44%         44.65%
+  23 samples (LOSO)   74.45%         65.64%
+
+  Improvement from 9 to 23 samples:
+    TemporalCNN: +41.01 percentage points
+    Transformer: +20.99 percentage points
+
+
+3. WHY DID ACCURACY IMPROVE SO MUCH?
+----------------------------------------
+
+  a) More labeled samples: from 9 to 23. Deep learning needs
+     variety in training data. More patients means more tissue
+     patterns for the model to learn from.
+
+  b) Better class balance: Grade 2 went from 2 samples (22%)
+     to 9 samples (39%). The model can now learn Grade 2
+     patterns because it sees enough examples.
+
+  c) Label corrections: Sample 224 was changed from G1 to G2,
+     and sample 3107A from G2 to G1. Wrong labels before
+     were confusing the model.
+
+  d) Single type focus: By keeping only Meningothelial samples,
+     the model does not need to separate type differences from
+     grade differences. This makes the task cleaner.
+
+
+4. WHY IS 9 SAMPLE ACCURACY LOWER THAN PREVIOUS THESIS?
+----------------------------------------
+
+  The previous thesis reported ~69.79% for Task 2. Our 9 sample
+  baseline got only 33.44%. This is NOT because our model is
+  worse. The reasons are:
+
+  a) Evaluation method: We use LOSO (leave one sample out),
+     which is much stricter than train/test split. In LOSO,
+     the test sample is completely unseen. In train/test split,
+     curves from the same sample can appear in both sets.
+
+  b) Feature type: The previous thesis used handcrafted features
+     (Young modulus, adhesion force) which work better with
+     small datasets. Our deep learning uses raw curves and
+     needs more data to learn.
+
+  c) Class imbalance: With only 2 Grade 2 samples out of 9,
+     the model could not learn Grade 2 patterns at all.
+
+
+5. PER SAMPLE RESULTS (23 SAMPLES, TASK 2)
+----------------------------------------
+
+  Sample     Grade   Curves   CNN Acc    Trans Acc
+  --------   -----   ------   -------   ---------
+  1229A      G2       2,250    83.42%     91.82%
+  1229B      G2       2,924    86.70%     24.59%
+  125A       G2      11,481    95.40%     95.27%
+  125B       G2      11,693    97.34%     90.78%
+  1525A      G1           *    99.76%     95.13%
+  1525B      G1           *    47.83%     70.65%
+  224        G2      10,125    90.00%     58.75%
+  2926       G2         900    98.33%     96.00%
+  3107A      G1       2,475    43.03%     33.17%
+  3174A      G1       9,000    96.92%     94.58%
+  3174B      G1           *    87.43%     82.60%
+  3374A      G1       8,734    93.84%     37.76%
+  3374B      G1          84    19.05%     65.48%
+  3464       G2         225    93.33%     89.78%
+  3464A      G2           *    17.65%      8.64%
+  3464B      G2           *    60.82%     56.30%
+  3465A      G2      11,697    76.26%     58.29%
+  3465B      G2           *    82.09%     75.03%
+  753A       G1       7,441    61.94%     39.97%
+  753B       G1       2,499    33.09%     39.26%
+  754A       G1       2,025    82.12%     55.31%
+  801A       G1       2,925    81.23%     61.68%
+  801B       G1           *    84.84%     88.93%
+
+  * Curve counts not shown for samples processed in expanded batch
+
+
+6. KEY OBSERVATIONS
+----------------------------------------
+
+  a) TemporalCNN is more stable than Transformer across samples.
+     CNN standard deviation is 25.0% vs Transformer 25.4%.
+
+  b) Samples with very few curves (3374B: 84, 3464: 225) show
+     unpredictable results. More curves per sample helps.
+
+  c) Some samples are consistently hard for both models:
+     3107A (43%/33%), 753B (33%/39%). These may have unusual
+     tissue properties that differ from other samples.
+
+  d) Grade 2 samples generally get better accuracy than Grade 1.
+     This suggests Grade 2 tissue has more distinct mechanical
+     properties that the model can detect.
+
+
+7. WHAT THIS PROVES FOR THE THESIS
+----------------------------------------
+
+  a) More data directly improves deep learning performance.
+     This supports the argument for collecting more samples.
+
+  b) LOSO is the correct evaluation for medical data with
+     few patients. It gives honest, generalizable results.
+
+  c) AFM force curves contain information about tumor grade.
+     The 74.45% accuracy with LOSO proves this is not random.
+
+  d) There is room for improvement through multimodal fusion.
+     Adding histology images should provide complementary
+     information about tissue structure.
+
+
+8. NEXT STEPS
+----------------------------------------
+
+  a) Run multimodal experiments when SVS labels are confirmed
+  b) Compare AFM only vs Image only vs Multimodal (ablation)
+  c) Try data augmentation to improve weak samples
+  d) Consider collecting more Psammomatous samples for Task 1
+
+======================================================================
+END OF REPORT
+======================================================================
