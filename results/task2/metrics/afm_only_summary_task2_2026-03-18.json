@@ -1,0 +1,40 @@
+{
+  "AFMClassifier_temporal_cnn": {
+    "accuracy": 0.14666666666666667,
+    "f1_macro": 0.12790697674418605,
+    "f1_weighted": 0.2558139534883721,
+    "precision_macro": 0.5,
+    "recall_macro": 0.07333333333333333,
+    "auc_roc": NaN,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        2112,
+        363
+      ]
+    ],
+    "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00         0\nGrade_2_Atypical       1.00      0.15      0.26      2475\n\n        accuracy                           0.15      2475\n       macro avg       0.50      0.07      0.13      2475\n    weighted avg       1.00      0.15      0.26      2475\n"
+  },
+  "AFMClassifier_transformer": {
+    "accuracy": 0.0,
+    "f1_macro": 0.0,
+    "f1_weighted": 0.0,
+    "precision_macro": 0.0,
+    "recall_macro": 0.0,
+    "auc_roc": NaN,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        2475,
+        0
+      ]
+    ],
+    "classification_report": "                  precision    recall  f1-score   support\n\n  Grade_1_Benign       0.00      0.00      0.00       0.0\nGrade_2_Atypical       0.00      0.00      0.00    2475.0\n\n        accuracy                           0.00    2475.0\n       macro avg       0.00      0.00      0.00    2475.0\n    weighted avg       0.00      0.00      0.00    2475.0\n"
+  }
+}
